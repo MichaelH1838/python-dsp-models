@@ -1,7 +1,5 @@
 # Homework 1 --- 10/14/2026
 
-import fpbinary as fp
-
 N = 512
 bits = 8
 
@@ -34,3 +32,6 @@ for sample in input_values:
 
     output_values.append(out)
     test_point.append(sum_1)
+
+print("First 50 output bits:", "".join(str(b) for b in output_values[:50]))
+print(f"Density of 1s: {sum(output_values)/N:.4f}  (expected {(-125 + full_scale)/(2*full_scale):.4f})")
